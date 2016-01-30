@@ -1,246 +1,246 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
-  "id": "http://jsonschema.net",
+  "id": "/",
   "type": "object",
   "properties": {
     "version": {
-      "id": "http://jsonschema.net/version",
+      "id": "version",
       "type": "string"
     },
     "environments": {
-      "id": "http://jsonschema.net/environments",
+      "id": "environments",
       "type": "array",
       "items": {
-        "id": "http://jsonschema.net/environments/0",
+        "id": "0",
         "type": "object",
         "properties": {
           "name": {
-            "id": "http://jsonschema.net/environments/0/name",
+            "id": "name",
             "type": "string"
           },
           "endpoint": {
-            "id": "http://jsonschema.net/environments/0/endpoint",
+            "id": "endpoint",
             "type": "string"
           }
         }
       }
     },
     "documents": {
-      "id": "http://jsonschema.net/documents",
+      "id": "documents",
       "type": "array",
       "items": [
         {
-          "id": "http://jsonschema.net/documents/0",
+          "id": "0",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/0/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/0/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/0/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/0/description",
+              "id": "description",
               "type": "string"
             },
             "consumes": {
-              "id": "http://jsonschema.net/documents/0/consumes",
+              "id": "consumes",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/0/consumes/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/0/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/0/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/0/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/0/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": []
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/0/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/0/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/0/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/0/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/0/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/0/payloads/request/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/0/payloads/request/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "constraints": {
-                        "id": "http://jsonschema.net/documents/0/payloads/request/0/constraints",
+                        "id": "constraints",
                         "type": "array",
                         "items": {
-                          "id": "http://jsonschema.net/documents/0/payloads/request/0/constraints/0",
+                          "id": "0",
                           "type": "object",
                           "properties": {
                             "constraint": {
-                              "id": "http://jsonschema.net/documents/0/payloads/request/0/constraints/0/constraint",
+                              "id": "constraint",
                               "type": "string"
                             },
                             "type": {
-                              "id": "http://jsonschema.net/documents/0/payloads/request/0/constraints/0/type",
+                              "id": "type",
                               "type": "string"
                             }
                           }
                         }
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/0/payloads/request/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/0/payloads/request/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/0/payloads/request/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/2",
+                            "id": "2",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/2/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/2/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/2/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/3",
+                            "id": "3",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/3/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/3/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/3/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/4",
+                            "id": "4",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/4/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/4/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/4/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/5",
+                            "id": "5",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/5/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/5/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/request/0/properties/5/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -251,60 +251,60 @@
                   }
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/0/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/0/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/0/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/0/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/0/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/0/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/0/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -317,41 +317,41 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/0/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/0/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/0/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/0/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/0/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/0/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/0/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/0/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/0/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -361,109 +361,109 @@
           }
         },
         {
-          "id": "http://jsonschema.net/documents/1",
+          "id": "1",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/1/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/1/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/1/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/1/description",
+              "id": "description",
               "type": "string"
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/1/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/1/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/1/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/1/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": [
                     {
-                      "id": "http://jsonschema.net/documents/1/parameters/path/0",
+                      "id": "0",
                       "type": "object",
                       "properties": {
                         "name": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/0/name",
+                          "id": "name",
                           "type": "string"
                         },
                         "nullable": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/0/nullable",
+                          "id": "nullable",
                           "type": "boolean"
                         },
                         "constraints": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/0/constraints",
+                          "id": "constraints",
                           "type": "array",
                           "items": {
-                            "id": "http://jsonschema.net/documents/1/parameters/path/0/constraints/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "constraint": {
-                                "id": "http://jsonschema.net/documents/1/parameters/path/0/constraints/0/constraint",
+                                "id": "constraint",
                                 "type": "string"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/parameters/path/0/constraints/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           }
                         },
                         "type": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/0/type",
+                          "id": "type",
                           "type": "string"
                         }
                       }
                     },
                     {
-                      "id": "http://jsonschema.net/documents/1/parameters/path/1",
+                      "id": "1",
                       "type": "object",
                       "properties": {
                         "name": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/1/name",
+                          "id": "name",
                           "type": "string"
                         },
                         "nullable": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/1/nullable",
+                          "id": "nullable",
                           "type": "boolean"
                         },
                         "constraints": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/1/constraints",
+                          "id": "constraints",
                           "type": "array",
                           "items": {
-                            "id": "http://jsonschema.net/documents/1/parameters/path/1/constraints/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "constraint": {
-                                "id": "http://jsonschema.net/documents/1/parameters/path/1/constraints/0/constraint",
+                                "id": "constraint",
                                 "type": "string"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/parameters/path/1/constraints/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           }
                         },
                         "type": {
-                          "id": "http://jsonschema.net/documents/1/parameters/path/1/type",
+                          "id": "type",
                           "type": "string"
                         }
                       }
@@ -471,158 +471,158 @@
                   ]
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/1/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/1/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/1/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/1/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/1/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": []
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/1/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/1/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/1/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/1/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/1/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/1/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/2",
+                            "id": "2",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/2/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/2/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/2/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/3",
+                            "id": "3",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/3/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/3/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/3/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/4",
+                            "id": "4",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/4/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/4/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/4/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/5",
+                            "id": "5",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/5/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/5/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/1/payloads/response/0/properties/5/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -635,59 +635,59 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/1/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/1/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/1/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/1/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/1/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/1/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/1/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/1/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/1/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/1/messages/2",
+                  "id": "2",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/1/messages/2/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/1/messages/2/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/1/messages/2/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -697,158 +697,158 @@
           }
         },
         {
-          "id": "http://jsonschema.net/documents/2",
+          "id": "2",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/2/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/2/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/2/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/2/description",
+              "id": "description",
               "type": "string"
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/2/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/2/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/2/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/2/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/2/parameters/path/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "name": {
-                        "id": "http://jsonschema.net/documents/2/parameters/path/0/name",
+                        "id": "name",
                         "type": "string"
                       },
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/2/parameters/path/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "constraints": {
-                        "id": "http://jsonschema.net/documents/2/parameters/path/0/constraints",
+                        "id": "constraints",
                         "type": "array",
                         "items": {
-                          "id": "http://jsonschema.net/documents/2/parameters/path/0/constraints/0",
+                          "id": "0",
                           "type": "object",
                           "properties": {
                             "constraint": {
-                              "id": "http://jsonschema.net/documents/2/parameters/path/0/constraints/0/constraint",
+                              "id": "constraint",
                               "type": "string"
                             },
                             "type": {
-                              "id": "http://jsonschema.net/documents/2/parameters/path/0/constraints/0/type",
+                              "id": "type",
                               "type": "string"
                             }
                           }
                         }
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/2/parameters/path/0/type",
+                        "id": "type",
                         "type": "string"
                       }
                     }
                   }
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/2/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/2/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/2/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/2/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/2/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": []
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/2/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/2/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/2/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/2/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/2/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/2/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/2/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -861,41 +861,41 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/2/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/2/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/2/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/2/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/2/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/2/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/2/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/2/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/2/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -905,145 +905,145 @@
           }
         },
         {
-          "id": "http://jsonschema.net/documents/3",
+          "id": "3",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/3/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/3/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/3/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/3/description",
+              "id": "description",
               "type": "string"
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/3/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/3/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/3/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/3/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": [
                     {
-                      "id": "http://jsonschema.net/documents/3/parameters/path/0",
+                      "id": "0",
                       "type": "object",
                       "properties": {
                         "name": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/0/name",
+                          "id": "name",
                           "type": "string"
                         },
                         "nullable": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/0/nullable",
+                          "id": "nullable",
                           "type": "boolean"
                         },
                         "constraints": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/0/constraints",
+                          "id": "constraints",
                           "type": "array",
                           "items": {
-                            "id": "http://jsonschema.net/documents/3/parameters/path/0/constraints/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "constraint": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/0/constraints/0/constraint",
+                                "id": "constraint",
                                 "type": "string"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/0/constraints/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           }
                         },
                         "type": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/0/type",
+                          "id": "type",
                           "type": "string"
                         }
                       }
                     },
                     {
-                      "id": "http://jsonschema.net/documents/3/parameters/path/1",
+                      "id": "1",
                       "type": "object",
                       "properties": {
                         "name": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/1/name",
+                          "id": "name",
                           "type": "string"
                         },
                         "nullable": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/1/nullable",
+                          "id": "nullable",
                           "type": "boolean"
                         },
                         "constraints": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/1/constraints",
+                          "id": "constraints",
                           "type": "array",
                           "items": {
-                            "id": "http://jsonschema.net/documents/3/parameters/path/1/constraints/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "constraint": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/1/constraints/0/constraint",
+                                "id": "constraint",
                                 "type": "string"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/1/constraints/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           }
                         },
                         "type": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/1/type",
+                          "id": "type",
                           "type": "string"
                         }
                       }
                     },
                     {
-                      "id": "http://jsonschema.net/documents/3/parameters/path/2",
+                      "id": "2",
                       "type": "object",
                       "properties": {
                         "name": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/2/name",
+                          "id": "name",
                           "type": "string"
                         },
                         "nullable": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/2/nullable",
+                          "id": "nullable",
                           "type": "boolean"
                         },
                         "constraints": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/2/constraints",
+                          "id": "constraints",
                           "type": "array",
                           "items": {
-                            "id": "http://jsonschema.net/documents/3/parameters/path/2/constraints/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "constraint": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/2/constraints/0/constraint",
+                                "id": "constraint",
                                 "type": "string"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/3/parameters/path/2/constraints/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           }
                         },
                         "type": {
-                          "id": "http://jsonschema.net/documents/3/parameters/path/2/type",
+                          "id": "type",
                           "type": "string"
                         }
                       }
@@ -1051,86 +1051,86 @@
                   ]
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/3/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/3/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/3/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/3/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/3/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": []
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/3/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/3/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/3/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/3/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/3/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/3/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/3/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -1143,77 +1143,77 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/3/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/3/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/3/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/3/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/3/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/3/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/3/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/3/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/3/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/3/messages/2",
+                  "id": "2",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/3/messages/2/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/3/messages/2/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/3/messages/2/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/3/messages/3",
+                  "id": "3",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/3/messages/3/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/3/messages/3/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/3/messages/3/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -1223,216 +1223,216 @@
           }
         },
         {
-          "id": "http://jsonschema.net/documents/4",
+          "id": "4",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/4/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/4/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/4/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/4/description",
+              "id": "description",
               "type": "string"
             },
             "consumes": {
-              "id": "http://jsonschema.net/documents/4/consumes",
+              "id": "consumes",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/4/consumes/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/4/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/4/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/4/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/4/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": []
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/4/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/4/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/4/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/4/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/4/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/4/payloads/request/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/4/payloads/request/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "constraints": {
-                        "id": "http://jsonschema.net/documents/4/payloads/request/0/constraints",
+                        "id": "constraints",
                         "type": "array",
                         "items": {
-                          "id": "http://jsonschema.net/documents/4/payloads/request/0/constraints/0",
+                          "id": "0",
                           "type": "object",
                           "properties": {
                             "constraint": {
-                              "id": "http://jsonschema.net/documents/4/payloads/request/0/constraints/0/constraint",
+                              "id": "constraint",
                               "type": "string"
                             },
                             "type": {
-                              "id": "http://jsonschema.net/documents/4/payloads/request/0/constraints/0/type",
+                              "id": "type",
                               "type": "string"
                             }
                           }
                         }
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/4/payloads/request/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/4/payloads/request/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/4/payloads/request/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/2",
+                            "id": "2",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/2/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/2/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/2/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/3",
+                            "id": "3",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/3/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/3/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/3/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/4",
+                            "id": "4",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/4/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/4/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/4/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/5",
+                            "id": "5",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/5/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/5/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/request/0/properties/5/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -1443,60 +1443,60 @@
                   }
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/4/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/4/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/4/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/4/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/4/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/4/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/4/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -1509,41 +1509,41 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/4/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/4/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/4/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/4/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/4/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/4/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/4/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/4/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/4/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -1553,216 +1553,216 @@
           }
         },
         {
-          "id": "http://jsonschema.net/documents/5",
+          "id": "5",
           "type": "object",
           "properties": {
             "httpMethod": {
-              "id": "http://jsonschema.net/documents/5/httpMethod",
+              "id": "httpMethod",
               "type": "string"
             },
             "name": {
-              "id": "http://jsonschema.net/documents/5/name",
+              "id": "name",
               "type": "string"
             },
             "path": {
-              "id": "http://jsonschema.net/documents/5/path",
+              "id": "path",
               "type": "string"
             },
             "description": {
-              "id": "http://jsonschema.net/documents/5/description",
+              "id": "description",
               "type": "string"
             },
             "consumes": {
-              "id": "http://jsonschema.net/documents/5/consumes",
+              "id": "consumes",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/5/consumes/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "produces": {
-              "id": "http://jsonschema.net/documents/5/produces",
+              "id": "produces",
               "type": "array",
               "items": {
-                "id": "http://jsonschema.net/documents/5/produces/0",
+                "id": "0",
                 "type": "string"
               }
             },
             "parameters": {
-              "id": "http://jsonschema.net/documents/5/parameters",
+              "id": "parameters",
               "type": "object",
               "properties": {
                 "path": {
-                  "id": "http://jsonschema.net/documents/5/parameters/path",
+                  "id": "path",
                   "type": "array",
                   "items": []
                 },
                 "form": {
-                  "id": "http://jsonschema.net/documents/5/parameters/form",
+                  "id": "form",
                   "type": "array",
                   "items": []
                 },
                 "query": {
-                  "id": "http://jsonschema.net/documents/5/parameters/query",
+                  "id": "query",
                   "type": "array",
                   "items": []
                 },
                 "header": {
-                  "id": "http://jsonschema.net/documents/5/parameters/header",
+                  "id": "header",
                   "type": "array",
                   "items": []
                 }
               }
             },
             "payloads": {
-              "id": "http://jsonschema.net/documents/5/payloads",
+              "id": "payloads",
               "type": "object",
               "properties": {
                 "request": {
-                  "id": "http://jsonschema.net/documents/5/payloads/request",
+                  "id": "request",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/5/payloads/request/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/5/payloads/request/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "constraints": {
-                        "id": "http://jsonschema.net/documents/5/payloads/request/0/constraints",
+                        "id": "constraints",
                         "type": "array",
                         "items": {
-                          "id": "http://jsonschema.net/documents/5/payloads/request/0/constraints/0",
+                          "id": "0",
                           "type": "object",
                           "properties": {
                             "constraint": {
-                              "id": "http://jsonschema.net/documents/5/payloads/request/0/constraints/0/constraint",
+                              "id": "constraint",
                               "type": "string"
                             },
                             "type": {
-                              "id": "http://jsonschema.net/documents/5/payloads/request/0/constraints/0/type",
+                              "id": "type",
                               "type": "string"
                             }
                           }
                         }
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/5/payloads/request/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/5/payloads/request/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/5/payloads/request/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/2",
+                            "id": "2",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/2/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/2/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/2/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/3",
+                            "id": "3",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/3/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/3/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/3/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/4",
+                            "id": "4",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/4/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/4/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/4/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/5",
+                            "id": "5",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/5/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/5/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/request/0/properties/5/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -1773,60 +1773,60 @@
                   }
                 },
                 "response": {
-                  "id": "http://jsonschema.net/documents/5/payloads/response",
+                  "id": "response",
                   "type": "array",
                   "items": {
-                    "id": "http://jsonschema.net/documents/5/payloads/response/0",
+                    "id": "0",
                     "type": "object",
                     "properties": {
                       "nullable": {
-                        "id": "http://jsonschema.net/documents/5/payloads/response/0/nullable",
+                        "id": "nullable",
                         "type": "boolean"
                       },
                       "type": {
-                        "id": "http://jsonschema.net/documents/5/payloads/response/0/type",
+                        "id": "type",
                         "type": "string"
                       },
                       "collection": {
-                        "id": "http://jsonschema.net/documents/5/payloads/response/0/collection",
+                        "id": "collection",
                         "type": "boolean"
                       },
                       "properties": {
-                        "id": "http://jsonschema.net/documents/5/payloads/response/0/properties",
+                        "id": "properties",
                         "type": "array",
                         "items": [
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/0",
+                            "id": "0",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/0/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/0/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/0/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
                           },
                           {
-                            "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/1",
+                            "id": "1",
                             "type": "object",
                             "properties": {
                               "name": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/1/name",
+                                "id": "name",
                                 "type": "string"
                               },
                               "nullable": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/1/nullable",
+                                "id": "nullable",
                                 "type": "boolean"
                               },
                               "type": {
-                                "id": "http://jsonschema.net/documents/5/payloads/response/0/properties/1/type",
+                                "id": "type",
                                 "type": "string"
                               }
                             }
@@ -1839,41 +1839,41 @@
               }
             },
             "messages": {
-              "id": "http://jsonschema.net/documents/5/messages",
+              "id": "messages",
               "type": "array",
               "items": [
                 {
-                  "id": "http://jsonschema.net/documents/5/messages/0",
+                  "id": "0",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/5/messages/0/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/5/messages/0/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/5/messages/0/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
                 },
                 {
-                  "id": "http://jsonschema.net/documents/5/messages/1",
+                  "id": "1",
                   "type": "object",
                   "properties": {
                     "status": {
-                      "id": "http://jsonschema.net/documents/5/messages/1/status",
+                      "id": "status",
                       "type": "integer"
                     },
                     "message": {
-                      "id": "http://jsonschema.net/documents/5/messages/1/message",
+                      "id": "message",
                       "type": "string"
                     },
                     "success": {
-                      "id": "http://jsonschema.net/documents/5/messages/1/success",
+                      "id": "success",
                       "type": "boolean"
                     }
                   }
@@ -1885,11 +1885,11 @@
       ]
     },
     "updateTimestamp": {
-      "id": "http://jsonschema.net/updateTimestamp",
+      "id": "updateTimestamp",
       "type": "integer"
     },
     "updater": {
-      "id": "http://jsonschema.net/updater",
+      "id": "updater",
       "type": "string"
     }
   },
